@@ -2,7 +2,7 @@
 
 <a href="https://colab.research.google.com/github/nafisanazlee/CSE440-project/blob/main/notebook/project.ipynb" target="_parent"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/></a>
 
-CSE440 (Natural Language Processing) lab project, BRAC University.
+
 We compare classical, recurrent and transformer models for classifying social-media posts into seven mental-health classes.
 
 > **Not a diagnostic tool.** 
