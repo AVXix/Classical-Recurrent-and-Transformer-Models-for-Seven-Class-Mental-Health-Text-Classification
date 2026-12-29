@@ -7,15 +7,6 @@ We compare classical, recurrent and transformer models for classifying social-me
 
 > **Not a diagnostic tool.** These models are a course project. They must not be used to make decisions about any person. The dataset contains posts about suicide and self-harm.
 
-## Team
-
-| Name | Student ID |
-|---|---|
-| Nafisa Karim Nazlee | 24211008 |
-| Rafeed Ahmed | 24301069 |
-| Tazreean Shahariyr | 24301501 |
-| Avinabo Tarafder | 22101004 |
-
 ## Results
 
 Test-set scores of each model's best configuration, chosen on validation macro-F1. The 95% intervals come from 1,000 bootstrap resamples of the 7,626 test posts.
