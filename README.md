@@ -5,8 +5,7 @@
 CSE440 (Natural Language Processing) lab project, BRAC University.
 We compare classical, recurrent and transformer models for classifying social-media posts into seven mental-health classes.
 
-> **Not a diagnostic tool.** These models are a course project. They must not be used to make decisions about any person. The dataset contains posts about suicide and self-harm.
-
+> **Not a diagnostic tool.** 
 ## Results
 
 Test-set scores of each model's best configuration, chosen on validation macro-F1. The 95% intervals come from 1,000 bootstrap resamples of the 7,626 test posts.
